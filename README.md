@@ -1,33 +1,136 @@
+# Hey, I'm Rohim Kurniawan 👋
 
-<img src="https://media.suara.com/pictures/653x366/2022/10/09/72774-karakter-hu-tao-genshin-impact.webp" alt="hutao" style="max-width: 100%; max-height: 80%;">
-Hi My name is Rohim Kurniawan
+![Hu Tao Banner](https://media.suara.com/pictures/653x366/2022/10/09/72774-karakter-hu-tao-genshin-impact.webp)
 
-Mobile Developer
-----------------
+### Mobile Developer | AI-Assisted Developer | Software Engineer
 
-As an IT student I focus on the field of Mobile App programming especially Android Native, I focus on learning anything related to Mobile Development but not only on mobile I am also interested in learning web programming. The language I often use to build an App is Kotlin with Android Studio IDE and I also study Java and Javascript programming languages. I am dedicated to joining people who have an interest in this field so that I can add insight and implement what I learn.
+Building mobile and web applications with modern technologies, clean architecture, and AI-powered development workflows.
 
-* 🌍  I'm based in Jakarta
-* ✉️  You can contact me at [www.linkedin.com/in/rohimkurniawan456](mailto:www.linkedin.com/in/rohimkurniawan456)
-* 🧠  I'm learning Flutter, SwiftUi, JetpackCompose
+[![Profile Views](https://komarev.com/ghpvc/?username=Aimmzz&style=flat-square&color=blueviolet)](https://github.com/Aimmzz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rohimkurniawan456)
 
-### Skills
+---
 
+### 👨‍💻 About Me
 
-<p align="left">
-<a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a><a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" width="36" height="36" alt="Swift" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+I'm **Rohim Kurniawan**, a Software Developer passionate about building reliable, scalable, and user-friendly applications.
+
+My primary focus is **Mobile Development**, especially Android Native using Kotlin and Jetpack Compose. I also have experience building cross-platform applications with Flutter and Dart, as well as exploring web development.
+
+Beyond traditional software development, I'm actively exploring **AI-Assisted Development** and integrating AI tools into my daily workflow to build software more efficiently.
+
+I enjoy working on projects from initial ideas and system design to implementation, testing, and deployment.
+
+- 📍 Based in Indonesia
+- 💼 Mobile Developer
+- 📱 Android Native & Cross-platform Development
+- 🤖 Exploring AI-powered software development
+- 🚀 Interested in building products from idea to deployment
+- 🌱 Always learning and experimenting with new technologies
+
+---
+
+### 🛠️ Tech Stack
+
+**Mobile Development**
+
+![Mobile Stack](https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,swift)
+
+**Backend & Database**
+
+![Backend Stack](https://skillicons.dev/icons?i=firebase,mysql,postgres,supabase)
+
+**Tools & Workflow**
+
+![Tools](https://skillicons.dev/icons?i=git,github,figma,postman,docker,vscode)
+
+**Core Concepts**
+
+- Kotlin & Dart
+- Jetpack Compose & Material Design 3
+- Flutter & State Management
+- MVVM & MVC Architecture
+- Dependency Injection (Hilt)
+- REST API Integration
+- Room Database
+- Firebase
+- Git & Agile / Scrum
+
+---
+
+### 🤖 AI & Development Workflow
+
+I actively integrate AI tools into my software development workflow, using them as development partners to accelerate implementation, improve problem-solving, and explore better engineering approaches.
+
+**AI Development Tools**
+
+| Tool | Usage |
+|---|---|
+| Claude Code | AI-assisted coding, codebase exploration, implementation, and debugging |
+| Google Antigravity | AI-powered development environment and agentic workflows |
+| ChatGPT | Technical research, problem-solving, architecture discussions, and brainstorming |
+| Claude | Code analysis, technical planning, and development assistance |
+| Gemini | Research, technical exploration, and AI-assisted problem-solving |
+
+**End-to-End Development Workflow**
+
+```text
+  💡 Idea & Requirements
+          |
+          v
+  🏗️ Planning & Architecture
+          |
+          v
+  💻 AI-Assisted Development
+          |
+          v
+  🧪 Testing & Debugging
+          |
+          v
+  🔍 Code Review & Optimization
+          |
+          v
+  🚀 Deployment & Maintenance
+```
+
+My goal is to combine software engineering fundamentals with AI capabilities to build better products, faster — without compromising code quality and maintainability.
+
+---
+
+### 🚀 What I Do
+
+| Area | Focus |
+|---|---|
+| Android Development | Native Android with Kotlin and Jetpack Compose |
+| Cross-platform | Building applications using Flutter |
+| Architecture | MVVM, MVC, and clean code practices |
+| UI/UX | Responsive interfaces and Material Design 3 |
+| API Integration | REST APIs, Firebase, and local databases |
+| AI-Assisted Development | Using AI agents and LLMs throughout the development lifecycle |
+
+---
+
+### 📊 GitHub Analytics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Aimmzz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Aimmzz&theme=tokyonight&hide_border=true)
+
+---
+
+### ⏱️ WakaTime Stats
+
+![WakaTime](https://github-stats-extended.vercel.app/api/wakatime?username=aimcode&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Aimmzz-181717?style=for-the-badge&logo=github)](https://github.com/Aimmzz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohim%20Kurniawan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rohimkurniawan456)
+
+---
+
+<p align="center">
+  <i>"Great software is built one line of code at a time."</i> ✨
 </p>
-
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/Aimmzz" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/rohimkurniawan456" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/Aimmzz"><img src="https://github-readme-stats.vercel.app/api?username=Aimmzz&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Aimmzz's GitHub stats" /></a>
-
-<a href="http://www.github.com/Aimmzz"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Aimmzz&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a> <br>
-![aimcode wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=aimcode&layout=compact)
